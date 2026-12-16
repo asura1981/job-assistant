@@ -1,0 +1,42 @@
+[
+  {
+    "id": "agent-engineer",
+    "jd": "建立 AI 員工。需要 Python 或 TypeScript，熟悉 Git、自動化測試、SQL、Linux、Docker，串接 LLM API（tool use、串流）。加分：Playwright、Ollama。",
+    "gold_skills": ["Python", "Git", "SQL", "Linux", "Docker", "LLM", "Playwright"]
+  },
+  {
+    "id": "fullstack-ai",
+    "jd": "全端開發與資料工程：設計 API 與資料庫，整合 LLM API、RAG、Tool Calling，建置預測功能，維護 Data Warehouse，負責雲端 CI/CD 與部署。",
+    "gold_skills": ["API", "LLM", "RAG", "Tool Calling", "Data Warehouse", "CI/CD"]
+  },
+  {
+    "id": "genai-frontend",
+    "jd": "設計開發生成式 AI／LLM 應用情境並建置前端服務介面，數據化用戶操作行為，跨平台 SSO 帳號認證及第三方服務 API 整合。",
+    "gold_skills": ["前端", "SSO", "API", "LLM"]
+  },
+  {
+    "id": "iso-security",
+    "jd": "協助導入並維運 ISO 27001、ISO 27701 制度，執行風險評鑑與內外部稽核；配合弱點掃描與滲透測試；負責 Secure SDLC 與程式碼審查；推動 ISO 42001 AI 系統治理，評估 LLM 與 RAG 系統的資安與隱私風險。",
+    "gold_skills": ["ISO 27001", "ISO 27701", "風險評鑑", "弱點掃描", "滲透測試", "Secure SDLC", "ISO 42001", "LLM", "RAG"]
+  },
+  {
+    "id": "english-backend",
+    "jd": "We are hiring a backend engineer. Required: Python, FastAPI, PostgreSQL, Docker, and experience with AWS. Nice to have: Kubernetes and Terraform.",
+    "gold_skills": ["Python", "FastAPI", "PostgreSQL", "Docker", "AWS", "Kubernetes", "Terraform"]
+  },
+  {
+    "id": "data-analyst",
+    "jd": "負責資料清理與報表分析，熟悉 SQL、Excel 與 Tableau，具備 Python 資料分析（pandas）經驗，能與業務單位溝通需求。",
+    "gold_skills": ["SQL", "Excel", "Tableau", "Python", "pandas"]
+  },
+  {
+    "id": "ml-engineer",
+    "jd": "訓練與部署機器學習模型，熟悉 PyTorch、scikit-learn，具備 MLOps 與 Docker 經驗，了解模型監控。有 Kubernetes 經驗者佳。",
+    "gold_skills": ["PyTorch", "scikit-learn", "MLOps", "Docker", "Kubernetes"]
+  },
+  {
+    "id": "frontend",
+    "jd": "使用 React 與 TypeScript 開發前端介面，熟悉 Git 與 REST API 串接，了解 Playwright 或 Cypress 端對端測試。",
+    "gold_skills": ["React", "TypeScript", "Git", "REST API", "Playwright", "Cypress"]
+  }
+]
